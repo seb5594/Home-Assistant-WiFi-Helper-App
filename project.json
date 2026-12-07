@@ -1,7 +1,7 @@
 {
   "version": "2026.11.26",
   "protocol": 4,
-  "base_image": "ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.24-2026.11.1",
+  "base_image": "ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25",
   "build_packages": [
     "build-base",
     "openssl-dev",

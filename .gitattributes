@@ -2,3 +2,7 @@
 *.bin -text
 
 # Lightleak stagers intentionally contain no NUL bytes; never normalize their line endings.
+
+# GitHub Actions workflow YAML must use LF.
+.github/workflows/*.yml text eol=lf
+.github/workflows/*.yaml text eol=lf

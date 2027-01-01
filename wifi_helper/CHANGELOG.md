@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.1
+
+- Rebuild on the personal Home Assistant Python 3.14 base release 2026.12.0 (Alpine 3.25), keeping the existing architecture support and application configuration.
+
 ## 2026.11.26
 
 - **Breaking, protocol 4:** clients find the helper by its Home Assistant host name (`4c7fee11-wifi-helper` for the official repository) over a small HTTP API instead of sharing a pairing secret. The `pairing_token` option is gone from the helper and from all clients. Inventory is served over HTTP; the radio still moves through the Unix socket because a namespace descriptor cannot travel over HTTP.
